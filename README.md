@@ -1,1 +1,1 @@
-# school-inventory
+# inventory
